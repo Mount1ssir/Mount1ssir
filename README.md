@@ -9,6 +9,7 @@
 | [WordBridge](https://github.com/Mount1ssir/translator-) | Chercher un mot anglais en mode avion dès le premier lancement, ou traduire entre le français, l’anglais et l’arabe. | Kotlin, Android, ML Kit |
 | [Hifz](https://github.com/Mount1ssir/Hifz-open-source) | Masquer les mots d’un passage, les retrouver de mémoire et suivre ses révisions. | Flutter, Dart |
 | [Travelo sur Kubernetes](https://github.com/Mount1ssir/k8s-travelo) | Suivre le parcours d’une réservation entre l’interface web, l’API et la base de données, puis explorer leur déploiement. | React, Spring Boot, MySQL, Kubernetes |
+| [BarkahFlow](https://github.com/Mount1ssir/barkahflow) | Suivre une vente depuis la sélection des produits jusqu’au passage en caisse. | TypeScript, Next.js, Capacitor, Supabase |
 | [ComptaCloud](https://github.com/Mount1ssir/ComptaCloud) | Explorer la gestion des dossiers clients et des droits d’accès dans un cabinet comptable. | Next.js, TypeScript, Supabase, PostgreSQL |
 | [Bankify](https://github.com/Mount1ssir/Bankify---Application-Web-de-Gestion-des-D-penses) | Saisir des revenus et des dépenses, puis visualiser leur répartition par catégorie. | JavaScript, Express, MongoDB |
 
@@ -20,4 +21,4 @@ Mes projets couvrent aussi **Java, Python, HTML/CSS, Node.js, React Native, Expo
 
 **Parcours** · Cycle ingénieur ASEDS à l’INPT de Rabat · CPGE TSI au lycée Reda Slaoui, Agadir (2023–2025) · Bac STE au lycée Ibn Soulayman Rasmouki, Tiznit (2023).
 
-[LinkedIn](https://linkedin.com/in/mustapha-mountassir) · [E-mail](mailto:mountassir.mustapha@ine.inpt.ac.ma)
+[LinkedIn](https://www.linkedin.com/in/mustapha-mountassir-baa40838a/) · [E-mail](mailto:mountassir.mustapha@ine.inpt.ac.ma)
