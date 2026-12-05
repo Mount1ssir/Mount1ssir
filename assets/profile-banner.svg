@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="244" viewBox="0 0 1000 244" role="img" aria-labelledby="title desc">
+  <title id="title">Mustapha Mountassir · Génie logiciel</title>
+  <desc id="desc">Étudiant ingénieur à l’INPT, Rabat. Motif géométrique inspiré du zellige marocain.</desc>
+  <defs>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1" fill="#417573"/></pattern>
+    <clipPath id="edge"><rect width="1000" height="244" rx="16"/></clipPath>
+  </defs>
+  <g clip-path="url(#edge)">
+    <rect width="1000" height="244" fill="#102d32"/>
+    <rect x="624" width="376" height="244" fill="url(#grid)" opacity=".65"/>
+    <path d="M47 46h43" stroke="#e2b16e" stroke-width="4"/>
+    <text x="47" y="86" font-family="DejaVu Sans,Arial,sans-serif" font-size="19" letter-spacing="3" fill="#8ed8cf">GÉNIE LOGICIEL</text>
+    <text x="43" y="150" font-family="Georgia,DejaVu Serif,serif" font-size="57" fill="#fff8e9">Mustapha Mountassir</text>
+    <text x="47" y="196" font-family="DejaVu Sans,Arial,sans-serif" font-size="21" fill="#d0e4df">Étudiant ingénieur · INPT Rabat</text>
+    <g transform="translate(828 122) rotate(22.5)">
+      <circle r="153" fill="none" stroke="#285258"/>
+      <g transform="rotate(0)"><path d="M0 -33 -18 -59 0 -91 18 -59Z" fill="#4caca0"/><path d="M0 -100 -11 -119 0 -140 11 -119Z" fill="#e2b16e"/><path d="M20 -62 32 -92 52 -111 47 -82Z" fill="#20615e"/></g>
+      <g transform="rotate(45)"><path d="M0 -33 -18 -59 0 -91 18 -59Z" fill="#318a82"/><path d="M0 -100 -11 -119 0 -140 11 -119Z" fill="#e2b16e"/><path d="M20 -62 32 -92 52 -111 47 -82Z" fill="#20615e"/></g>
+      <g transform="rotate(90)"><path d="M0 -33 -18 -59 0 -91 18 -59Z" fill="#4caca0"/><path d="M0 -100 -11 -119 0 -140 11 -119Z" fill="#e2b16e"/><path d="M20 -62 32 -92 52 -111 47 -82Z" fill="#20615e"/></g>
+      <g transform="rotate(135)"><path d="M0 -33 -18 -59 0 -91 18 -59Z" fill="#318a82"/><path d="M0 -100 -11 -119 0 -140 11 -119Z" fill="#e2b16e"/><path d="M20 -62 32 -92 52 -111 47 -82Z" fill="#20615e"/></g>
+      <g transform="rotate(180)"><path d="M0 -33 -18 -59 0 -91 18 -59Z" fill="#4caca0"/><path d="M0 -100 -11 -119 0 -140 11 -119Z" fill="#e2b16e"/><path d="M20 -62 32 -92 52 -111 47 -82Z" fill="#20615e"/></g>
+      <g transform="rotate(225)"><path d="M0 -33 -18 -59 0 -91 18 -59Z" fill="#318a82"/><path d="M0 -100 -11 -119 0 -140 11 -119Z" fill="#e2b16e"/><path d="M20 -62 32 -92 52 -111 47 -82Z" fill="#20615e"/></g>
+      <g transform="rotate(270)"><path d="M0 -33 -18 -59 0 -91 18 -59Z" fill="#4caca0"/><path d="M0 -100 -11 -119 0 -140 11 -119Z" fill="#e2b16e"/><path d="M20 -62 32 -92 52 -111 47 -82Z" fill="#20615e"/></g>
+      <g transform="rotate(315)"><path d="M0 -33 -18 -59 0 -91 18 -59Z" fill="#318a82"/><path d="M0 -100 -11 -119 0 -140 11 -119Z" fill="#e2b16e"/><path d="M20 -62 32 -92 52 -111 47 -82Z" fill="#20615e"/></g>
+      <rect x="-22" y="-22" width="44" height="44" fill="#edc791"/>
+      <rect x="-22" y="-22" width="44" height="44" transform="rotate(45)" fill="#edc791"/>
+      <circle r="8" fill="#154246"/>
+    </g>
+  </g>
+</svg>
