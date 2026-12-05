@@ -1,24 +1,39 @@
-# Mustapha Mountassir
+![Mustapha Mountassir · Étudiant ingénieur en génie logiciel à l’INPT de Rabat](assets/profile-banner.svg)
 
-Étudiant ingénieur en génie logiciel à l’INPT de Rabat, filière **Advanced Software Engineering for Digital Services (ASEDS)**. J’aime construire des applications qui restent utiles quand la connexion disparaît. Deux de mes projets Android abordent ce problème sous des angles différents : retrouver le sens d’un mot et réviser un passage du Coran.
+[LinkedIn](https://www.linkedin.com/in/mustapha-mountassir-baa40838a/) · [Me contacter par e-mail](mailto:mountassir.mustapha@ine.inpt.ac.ma)
 
-## Quelques projets à explorer
+**Que peut encore faire une application quand on passe en mode avion ?** C’est une question qui relie plusieurs de mes projets. Sur Android, j’ai travaillé sur deux usages très différents : chercher un mot et réviser un passage du Coran. Dans les deux cas, une décision technique change l’expérience dès la première ouverture : quelles données embarquer avec l’application ?
 
-| Projet | Ce que vous pouvez essayer | Technologies |
-| --- | --- | --- |
-| [WordBridge](https://github.com/Mount1ssir/translator-) | Chercher un mot anglais en mode avion dès le premier lancement, ou traduire entre le français, l’anglais et l’arabe. | Kotlin, Android, ML Kit |
-| [Hifz](https://github.com/Mount1ssir/Hifz-open-source) | Masquer les mots d’un passage, les retrouver de mémoire et suivre ses révisions. | Flutter, Dart |
-| [Travelo sur Kubernetes](https://github.com/Mount1ssir/k8s-travelo) | Suivre le parcours d’une réservation entre l’interface web, l’API et la base de données, puis explorer leur déploiement. | React, Spring Boot, MySQL, Kubernetes |
-| [BarkahFlow](https://github.com/Mount1ssir/barkahflow) | Suivre une vente depuis la sélection des produits jusqu’au passage en caisse. | TypeScript, Next.js, Capacitor, Supabase |
-| [ComptaCloud](https://github.com/Mount1ssir/ComptaCloud) | Explorer la gestion des dossiers clients et des droits d’accès dans un cabinet comptable. | Next.js, TypeScript, Supabase, PostgreSQL |
-| [Bankify](https://github.com/Mount1ssir/Bankify---Application-Web-de-Gestion-des-D-penses) | Saisir des revenus et des dépenses, puis visualiser leur répartition par catégorie. | JavaScript, Express, MongoDB |
+### Deux applications à essayer hors ligne
 
-## Technologies et formation
+**[WordBridge](https://github.com/Mount1ssir/translator-)** · `Kotlin` `Android` `ML Kit`  
+Installez l’APK, activez le mode avion, puis cherchez un mot anglais. Le dictionnaire embarqué contient plus d’un million d’entrées et fonctionne dès le premier lancement. Pour la traduction entre français, anglais et arabe, l’application gère séparément les modèles de langue. [Télécharger la version Android](https://github.com/Mount1ssir/translator-/releases/tag/v1.0.5) · [Explorer le dictionnaire Kotlin](https://github.com/Mount1ssir/translator-/blob/main/app/src/main/java/org/localtranslator/Dictionary.kt)
 
-Mes projets couvrent aussi **Java, Python, HTML/CSS, Node.js, React Native, Expo, Docker et Git**. J’utilise Linux pour le développement et Figma pour la conception d’interfaces.
+**[Hifz · حفظ](https://github.com/Mount1ssir/Hifz-open-source)** · `Flutter` `Dart`  
+Choisissez un passage du Coran et essayez de le restituer mot par mot. L’édition publique prépare les 604 pages à partir des sources Tanzil lors de la construction de l’application. Le lecteur et les exercices de mémorisation peuvent ensuite utiliser ces données sur le téléphone. [Voir comment les pages sont préparées](https://github.com/Mount1ssir/Hifz-open-source/blob/main/tool/import_quran.py)
 
-À l’INPT, le programme **INE1 et INE2** relie les structures de données, Linux, les réseaux et les bases relationnelles et NoSQL à la conception d’API, aux tests logiciels, aux systèmes distribués, au cloud, au DevOps, à la sécurité applicative et au machine learning.
+### Du geste de l’utilisateur au code
 
-**Parcours** · Cycle ingénieur ASEDS à l’INPT de Rabat · CPGE TSI au lycée Reda Slaoui, Agadir (2023–2025) · Bac STE au lycée Ibn Soulayman Rasmouki, Tiznit (2023).
+| Projet | Un parcours à suivre |
+| --- | --- |
+| **[BarkahFlow](https://github.com/Mount1ssir/barkahflow)** · Caisse et stock | Un commerçant ajoute un produit au panier et encaisse la vente. Suivez le parcours du [panier](https://github.com/Mount1ssir/barkahflow/tree/main/components/pos) jusqu’aux [tables SQLite](https://github.com/Mount1ssir/barkahflow/blob/main/src/lib/db.ts). |
+| **[Travelo](https://github.com/Mount1ssir/k8s-travelo)** · Réservation de vols | Comment la même adresse peut-elle servir l’interface React et l’API Spring Boot ? Les deux règles du [manifeste Ingress](https://github.com/Mount1ssir/k8s-travelo/blob/main/k8s/ingress.yaml) montrent où Kubernetes envoie chaque requête. |
+| **[ComptaCloud](https://github.com/Mount1ssir/ComptaCloud)** · Portail de cabinet comptable | Un cabinet invite un collaborateur à consulter ses dossiers clients. Les [migrations PostgreSQL](https://github.com/Mount1ssir/ComptaCloud/tree/main/supabase/migrations) permettent de suivre la construction des droits et de l’isolation entre cabinets. |
+| **[Bankify](https://github.com/Mount1ssir/Bankify---Application-Web-de-Gestion-des-D-penses)** · Finances personnelles | Une dépense saisie dans le navigateur rejoint le tableau de bord. Les [routes Express](https://github.com/Mount1ssir/Bankify---Application-Web-de-Gestion-des-D-penses/tree/main/backend/routes) relient la saisie aux données conservées dans MongoDB. |
 
-[LinkedIn](https://www.linkedin.com/in/mustapha-mountassir-baa40838a/) · [E-mail](mailto:mountassir.mustapha@ine.inpt.ac.ma)
+### Ma boîte à outils
+
+| Domaine | Technologies utilisées dans mes projets |
+| --- | --- |
+| Web et API | TypeScript, JavaScript, HTML/CSS, React, Next.js, Node.js, Express, Java, Spring Boot |
+| Mobile | Kotlin, Flutter, Dart, React Native, Expo, Capacitor |
+| Données | SQLite, PostgreSQL, Supabase, MySQL, MongoDB |
+| Développement et déploiement | Python, Git, Linux, Docker, Kubernetes, Figma |
+
+### Formation
+
+**Cycle ingénieur ASEDS · INPT, Rabat** — *Advanced Software Engineering for Digital Services*, en cours.  
+En **INE1**, le programme couvre l’algorithmique, la programmation orientée objet, Linux, les réseaux et les bases de données. En **INE2**, ces bases servent à concevoir et tester des API, à étudier les systèmes distribués et la sécurité applicative, et à aborder le cloud, le DevOps et le machine learning.
+
+**CPGE TSI** · Lycée Reda Slaoui, Agadir (2023–2025)  
+**Bac STE** · Lycée Ibn Soulayman Rasmouki, Tiznit (2023)
