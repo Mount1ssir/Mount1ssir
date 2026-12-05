@@ -1,79 +1,23 @@
-<div align="center">
-
 # Mustapha Mountassir
 
-**Étudiant Ingénieur en Génie Logiciel · INPT Rabat**
+Étudiant ingénieur en génie logiciel à l’INPT de Rabat, filière **Advanced Software Engineering for Digital Services (ASEDS)**. J’aime construire des applications qui restent utiles quand la connexion disparaît. Deux de mes projets Android abordent ce problème sous des angles différents : retrouver le sens d’un mot et réviser un passage du Coran.
 
-[![Email](https://img.shields.io/badge/Email-mountassir.mustapha@ine.inpt.ac.ma-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:mountassir.mustapha@ine.inpt.ac.ma)
-[![GitHub](https://img.shields.io/badge/GitHub-Mount1ssir-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Mount1ssir)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-mustapha--mountassir-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/mustapha-mountassir)
+## Quelques projets à explorer
 
-</div>
+| Projet | Ce que vous pouvez essayer | Technologies |
+| --- | --- | --- |
+| [WordBridge](https://github.com/Mount1ssir/translator-) | Chercher un mot anglais en mode avion dès le premier lancement, ou traduire entre le français, l’anglais et l’arabe. | Kotlin, Android, ML Kit |
+| [Hifz](https://github.com/Mount1ssir/Hifz-open-source) | Masquer les mots d’un passage, les retrouver de mémoire et suivre ses révisions. | Flutter, Dart |
+| [Travelo sur Kubernetes](https://github.com/Mount1ssir/k8s-travelo) | Suivre le parcours d’une réservation entre l’interface web, l’API et la base de données, puis explorer leur déploiement. | React, Spring Boot, MySQL, Kubernetes |
+| [ComptaCloud](https://github.com/Mount1ssir/ComptaCloud) | Explorer la gestion des dossiers clients et des droits d’accès dans un cabinet comptable. | Next.js, TypeScript, Supabase, PostgreSQL |
+| [Bankify](https://github.com/Mount1ssir/Bankify---Application-Web-de-Gestion-des-D-penses) | Saisir des revenus et des dépenses, puis visualiser leur répartition par catégorie. | JavaScript, Express, MongoDB |
 
----
+## Technologies et formation
 
-## 🛠️ Technologies & Outils
+Mes projets couvrent aussi **Java, Python, HTML/CSS, Node.js, React Native, Expo, Docker et Git**. J’utilise Linux pour le développement et Figma pour la conception d’interfaces.
 
-<div align="center">
+À l’INPT, le programme **INE1 et INE2** relie les structures de données, Linux, les réseaux et les bases relationnelles et NoSQL à la conception d’API, aux tests logiciels, aux systèmes distribués, au cloud, au DevOps, à la sécurité applicative et au machine learning.
 
-### 🌐 Web & Langages
-<p>
-  <img src="https://skillicons.dev/icons?i=html,css,js,python,java&theme=dark" />
-</p>
+**Parcours** · Cycle ingénieur ASEDS à l’INPT de Rabat · CPGE TSI au lycée Reda Slaoui, Agadir (2023–2025) · Bac STE au lycée Ibn Soulayman Rasmouki, Tiznit (2023).
 
-### ⚙️ Backend & Frameworks
-<p>
-  <img src="https://skillicons.dev/icons?i=nodejs,express&theme=dark" />
-</p>
-
-### 🗄️ Bases de Données
-<p>
-  <img src="https://skillicons.dev/icons?i=mongodb,mysql&theme=dark" />
-</p>
-
-### 📱 Mobile
-<p>
-  <img src="https://skillicons.dev/icons?i=react&theme=dark" />
-  <br><sub>React Native / Expo</sub>
-</p>
-
-### 🔧 Outils
-<p>
-  <img src="https://skillicons.dev/icons?i=git,github,linux,figma&theme=dark" />
-</p>
-
-</div>
-
----
-
-## 🚀 Projets
-
-**🏦 Bankify** — Application web de gestion des dépenses personnelles  
-`HTML/CSS · JavaScript · Node.js · Figma`
-
-**📦 Gestion de Stock (API NoSQL)** — API backend pour l'automatisation d'inventaire en temps réel  
-`Node.js · MongoDB` · [Code](https://github.com/Mount1ssir)
-
-**🗺️ Optimisation de Trajet (TSP)** — App mobile de calcul d'itinéraire optimal entre villes  
-`React Native · Expo · Géolocalisation`
-
-**💊 Gestion de Pharmacie** — Application desktop de gestion des transactions officinales  
-`Java`
-
-**🏭 Informatisation de Stock (Chaîne logistique)** — Architecture de données pour stocks interconnectés  
-`SQL · MCD/MLD`
-
----
-
-## 🎓 Formation
-
-- 🎓 **Cycle Ingénieur ASEDS** — INPT Rabat *(en cours)*
-- 📐 **CPGE TSI** — Reda Slaoui, Agadir *(2023–2025)*
-- 🏆 **Bac STE** — Lycée Ibn Soulayman Rasmouki, Tiznit *(2023)*
-
----
-
-
-<div align="center">
-<!--<sub>Ouvert aux opportunités de stage · Disponible à partir de Juin 2026</sub> -->
-</div>
+[LinkedIn](https://linkedin.com/in/mustapha-mountassir) · [E-mail](mailto:mountassir.mustapha@ine.inpt.ac.ma)
